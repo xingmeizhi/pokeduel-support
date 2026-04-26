@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PokeDuel Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fafafa;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 4px;
+    letter-spacing: -0.5px;
+  }
+  .tagline {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 18px;
+    margin-top: 32px;
+    margin-bottom: 8px;
+    letter-spacing: -0.2px;
+  }
+  p, li { font-size: 15px; }
+  ul { padding-left: 22px; }
+  a { color: #5b6cff; }
+  .contact-card {
+    margin-top: 16px;
+    padding: 20px 22px;
+    border: 1px solid #e0e0e6;
+    border-radius: 14px;
+    background: #fff;
+  }
+  .contact-card .label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #888;
+    margin-bottom: 6px;
+  }
+  .contact-card .value {
+    font-size: 17px;
+    font-weight: 600;
+  }
+  details {
+    border-top: 1px solid #e3e3e3;
+    padding: 12px 0;
+  }
+  details summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    list-style: none;
+  }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after { content: " +"; color: #888; }
+  details[open] summary::after { content: " −"; }
+  details p { margin-top: 8px; color: #555; }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #e3e3e3;
+    color: #888;
+    font-size: 13px;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0f0f12; color: #e8e8ea; }
+    .tagline, footer, details summary::after, details p { color: #888; }
+    footer, details { border-color: #2a2a30; }
+    a { color: #8a9bff; }
+    .contact-card { background: #14141c; border-color: #2a2a30; }
+    .contact-card .label { color: #888; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>PokeDuel Support</h1>
+  <p class="tagline">Pok&eacute;mon TCG match &amp; meta tracker</p>
+
+  <p>Need help, want to report a bug, or have a feature request? Reach out below.</p>
+
+  <div class="contact-card">
+    <div class="label">Email</div>
+    <div class="value"><a href="mailto:xingmeizhi@gmail.com">xingmeizhi@gmail.com</a></div>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>Why is the meta tier list a day behind?</summary>
+    <p>The tier list is rebuilt once per day from public online tournament data. The header in the Meta tab shows when the snapshot was last refreshed. Pull down on the list to fetch the most recent snapshot.</p>
+  </details>
+
+  <details>
+    <summary>Some matchup data is missing for a deck I expected to see.</summary>
+    <p>The app shows matchups for decks with a meaningful sample size in the source data. Lower-share decks may not have published matchup data yet. As more games are played online, those rows fill in automatically.</p>
+  </details>
+
+  <details>
+    <summary>I deleted an event by accident. Can I get my matches back?</summary>
+    <p>Deleting an event in PokeDuel does not delete the matches you logged for it. Open the Record tab and you'll still see those matches; the event simply shows as removed on the cards. If you'd like the event back as a label, just create a new event with the same details.</p>
+  </details>
+
+  <details>
+    <summary>Will my data sync between devices or iCloud?</summary>
+    <p>Currently no &mdash; everything stays on the device you logged it on. Sync is on the roadmap but is not part of this version.</p>
+  </details>
+
+  <details>
+    <summary>Does the app work without internet?</summary>
+    <p>Yes for match logging, your deck history, and stats. The Meta tier list and event schedule use the last cached snapshot when offline, so they keep working until you reconnect.</p>
+  </details>
+
+  <details>
+    <summary>How do I reset all my data?</summary>
+    <p>On iOS, deleting the app from the home screen removes all locally stored matches, decks, sessions, and events. There is no in-app &ldquo;reset all&rdquo; button at this time.</p>
+  </details>
+
+  <details>
+    <summary>Is PokeDuel an official Pok&eacute;mon app?</summary>
+    <p>No. PokeDuel is an independent fan-made tracking tool. Pok&eacute;mon and all related names and logos are trademarks of Nintendo / Creatures Inc. / GAME FREAK inc. PokeDuel is not affiliated with, endorsed by, or sponsored by these companies.</p>
+  </details>
+
+  <h2>Privacy</h2>
+  <p>See the <a href="https://xingmeizhi.github.io/pokeduel-privacy/">PokeDuel privacy policy</a>.</p>
+
+  <footer>&copy; 2026 PokeDuel</footer>
+</main>
+</body>
+</html>
